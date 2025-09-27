@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gundam Shop - Demo</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <!-- Link CSS ngoài -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">G</div>
+        <div>
+          <h1>Gundam Store</h1>
+          <div class="muted small">Cửa hàng Gundam</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#products">Sản phẩm</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+      <div class="search" role="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+          <path stroke="currentColor" stroke-width="1.5" d="M21 21l-4.35-4.35"></path>
+          <circle cx="11" cy="11" r="6" stroke="currentColor" stroke-width="1.5"></circle>
+        </svg>
+        <input id="searchInput" placeholder="Tìm Gundam, MG, RG, HG..." />
+        <button class="icon-btn">🔍</button>
+      </div>
+      <div class="icons">
+        <button class="icon-btn">♥</button>
+        <button class="icon-btn">🛒</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-header">
+          <div>
+            <small class="badge">Giảm 15% cho đơn đầu</small>
+            <h2>Chọn mẫu Gundam yêu thích — Chất lượng và chính hãng</h2>
+            <p class="muted">Từ MG, RG đến HG — cập nhật mẫu mới nhất, ship toàn quốc.</p>
+            <a class="cta" href="#products">Mua ngay</a>
+          </div>
+          <div class="muted right">
+            <div class="big">Free Shipping</div>
+            <div class="tiny">đơn trên 1,000,000₫</div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="promo">
+        <img src="images/robot.png" alt="Gundam RX-78">
+        <div class="promo-info">
+          <div class="meta-top">
+            <div>
+              <strong>bibi tutu</strong>
+              <div class="muted small">Số lượng có hạn</div>
+            </div>
+            <div class="price">₫1,200,000</div>
+          </div>
+          <div class="promo-actions">
+            <button class="btn-buy btn">Mua ngay</button>
+            <button class="btn-view btn">Chi tiết</button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <nav class="cats" aria-label="Danh mục sản phẩm">
+      <div class="cat active">Tất cả</div>
+      <div class="cat">MG</div>
+      <div class="cat">RG</div>
+      <div class="cat">HG</div>
+      <div class="cat">Limited</div>
+    </nav>
+<section id="products">
+      <div style="display:flex;justify-content:space-between;align-items:end;margin-bottom:12px">
+        <h3 style="margin:0">Sản phẩm nổi bật</h3>
+        <div class="muted">Hiển thị 1-60 trong 120+</div>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="thumb"><img src="images/0.png" alt="Gundam 38"></div><div class="meta"><div class="title">Gundam Universe X-EXO1 </div><div class="price">₫1,950,000</div></div><div class="muted" style="font-size:13px">MG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/1.png" alt="Gundam 39"></div><div class="meta"><div class="title">Gundam Lfrith Thorn </div><div class="price">₫2,000,000</div></div><div class="muted" style="font-size:13px">HG • 1/144 • Mobile suit Gundam </div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/2.png" alt="Gundam 40"></div><div class="meta"><div class="title">Gundam OX</div><div class="price">₫2,050,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/3.png" alt="Gundam 41"></div><div class="meta"><div class="title">Gundam pikachu </div><div class="price">₫2,100,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/4.png" alt="Gundam 42"></div><div class="meta"><div class="title">Gundam F-E </div><div class="price">₫2,150,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/5.png" alt="Gundam 43"></div><div class="meta"><div class="title">Gundam Banana </div><div class="price">₫2,200,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/6.png" alt="Gundam 44"></div><div class="meta"><div class="title">Gundam Blu-X </div><div class="price">₫2,250,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/7.png" alt="Gundam 45"></div><div class="meta"><div class="title">Gundam pokemon </div><div class="price">₫2,300,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/8.png" alt="Gundam 46"></div><div class="meta"><div class="title">Gundam Bandai</div><div class="price">₫2,350,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/9.png" alt="Gundam 47"></div><div class="meta"><div class="title">Gundam RG </div><div class="price">₫2,000,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/10.png" alt="Gundam 48"></div><div class="meta"><div class="title">Gundam mon </div><div class="price">₫2,050,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/11.png" alt="Gundam 49"></div><div class="meta"><div class="title">Gundam cute</div><div class="price">₫2,100,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/12.png" alt="Gundam 50"></div><div class="meta"><div class="title">Gundam bibi</div><div class="price">₫2,150,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/13.png" alt="Gundam 51"></div><div class="meta"><div class="title">Gundam Test-70 </div><div class="price">₫2,200,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/14.png" alt="Gundam 52"></div><div class="meta"><div class="title">Gundam GM-01 </div><div class="price">₫2,250,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/15.png" alt="Gundam 53"></div><div class="meta"><div class="title">Gundam Dragon-call </div><div class="price">₫2,300,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+        <article class="card"><div class="thumb"><img src="images/16.png" alt="Gundam 54"></div><div class="meta"><div class="title">Gundam Model 54</div><div class="price">₫2,350,000</div></div><div class="muted" style="font-size:13px">MG/RG/HG • 1/100 • Plastic model</div><div class="actions"><button class="btn btn-view">Xem</button><button class="btn btn-buy">Thêm vào giỏ</button></div></article>
+      </div>
+    </section>
+    <section id="products">
+      <div class="section-head">
+        <h3>Sản phẩm nổi bật</h3>
+        <div class="muted">Hiển thị 1-60 trong 120+</div>
+      </div>
+      <div class="grid">
+        <!-- Các card sản phẩm (như bạn đã viết) -->
+      </div>
+    </section>
+  </div>
+
+  <div class="container">
+    <footer>
+      <div>
+        <h4>THÔNG TIN LIÊN HỆ</h4>
+        <p><strong>Địa chỉ:</strong> xóm phú thành, xã hưng thành, hưng nguyên</p>
+        <p><strong>Điện thoại:</strong> 0707791000</p>
+        <p><strong>Email:</strong> tranvanhau2006@gmail.com</p>
+        <p><strong>Giờ làm việc:</strong> Thứ 3 - Chủ Nhật (09h-20h)<br>Thứ 2 nghỉ</p>
+      </div>
+      <div>
+        <h4>AZGUNDAM.COM</h4>
+        <a href="#">Giới thiệu AZGundam</a>
+        <a href="#">Điều khoản sử dụng</a>
+        <a href="#">Hướng dẫn đặt hàng</a>
+        <a href="#">Giao hàng - Đổi hàng</a>
+        <a href="#">Phương thức thanh toán</a>
+      </div>
+      <div>
+        <h4>TIN TỨC</h4>
+        <a href="#">Blog Gundam</a>
+        <a href="#">Gundam Review</a>
+        <a href="#">Khuyến mãi</a>
+        <a href="#">Thông tin</a>
+      </div>
+      <div>
+        <h4>LIÊN KẾT</h4>
+        <a href="#">DMCA Protected</a>
+        <a href="#">Bộ Công Thương</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
